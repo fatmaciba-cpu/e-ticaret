@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+    --color-color1: #1A3C34;
+    --color-color2: #ffff;
+    --color-color3: #489C67;
+    --color-color4: #00ff7b;
+    --color-color5: #9E9E9E;
+}
+
+body {
+    @apply bg-linear-to-r from-black via-gray-950 to-emerald-950;
+    @apply text-color3;
+}
